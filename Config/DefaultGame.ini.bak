@@ -1,0 +1,8 @@
+[/Script/EngineSettings.GeneralProjectSettings]
+ProjectID=EFBCFCA92D4FB50F2944E6BEFFC25482
+ProjectName=Vehicle Game Template
+
+[ConsoleVariables]
+CommonUI.CheckKeyboardFocusAndParentage=1
+CommonUI.DisallowUserFocusedWidgetForPendingFocusRecipient=1
+CommonUI.FallbackToDesiredOnAutoRestoreFailure=1

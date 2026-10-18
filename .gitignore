@@ -1,0 +1,20 @@
+# Unreal generated / local folders
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/*/Intermediate/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE / OS
+*.xcworkspace/
+*.xcodeproj/
+.vs/
+.vscode/
+.idea/
+*.sln
+.DS_Store
+
+# local Claude Code settings
+.claude/settings.local.json
